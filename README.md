@@ -73,11 +73,13 @@ lead generation and business development.
 🌐 Custom Website Projects
 ⚙️ Automation Projects
 
+
 <h2>🔥 GitHub Streak</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Syedghufran1&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com/?user=Syedghufran1&theme=tokyonight&background=1a1b27&border=414868&stroke=414868&ring=bb9af7&fire=ff9e64&currStreakLabel=7aa2f7" />
 </p>
+
 
 <h2>🤝 Let's Connect</h2>
 
